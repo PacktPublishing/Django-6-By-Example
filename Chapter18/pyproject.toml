@@ -18,5 +18,5 @@ dependencies = [
     "pytest-django~=4.14.0",
     "redis==8.0.0",
     "requests==2.34.2",
-    "sqlparse==0.6.0",
+    "sqlparse==0.6.1",
 ]
